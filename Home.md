@@ -22,6 +22,9 @@ SWI 0x040005 | .
 SWI 0x040006 | .
 SWI 0x040007 | ULONG MakeFunctions(void *target, void *fns[], void *fnDisp);
 SWI 0x040008 | .
+...          | ...
+SWI 0x04FF00 | ULONG AddSWIHandler(UBYTE Chunk, void (*Handler)(ULONG SwiNum, ...); //Must be library calling.
+SWI 0x04FF00 | ULONG RemSWIHandler(UBYTE Chunk); //Must be same library calling as handler is in.
 
 This list is a work in progress.
 
